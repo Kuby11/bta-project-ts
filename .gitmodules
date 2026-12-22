@@ -1,3 +1,12 @@
-[submodule "saba-qchqiani_loan-calculator"]
-	path = feature/loan-calculator
+[submodule "mariam-cucqiridze_currency-converter"]
+	path = mariam-cucqiridze_currency-converter
 	url = https://github.com/Kuby11/bta-project-ts.git
+	branch = mariam-cucqiridze_currency-converter
+[submodule "mariam-zautashvili_deposit-calculator"]
+	path = mariam-zautashvili_deposit-calculator
+	url = https://github.com/Kuby11/bta-project-ts.git
+	branch = mariam-zautashvili_deposit-calculator
+[submodule "saba-qochqiani_loan-calculator"]
+	path = saba-qochqiani_loan-calculator
+	url = https://github.com/Kuby11/bta-project-ts.git
+	branch = saba-qochqiani_loan-calculator
