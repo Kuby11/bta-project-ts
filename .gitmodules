@@ -1,0 +1,3 @@
+[submodule "feature/loan-calculator"]
+	path = feature/loan-calculator
+	url = https://github.com/Kuby11/bta-project-ts.git
