@@ -1,0 +1,17 @@
+{
+  "name": "student1-loan-calculator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Independent Loan Calculator app (Student 1) — Georgian UI, built with TypeScript, Vite, HTML and CSS.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5"
+  }
+}
