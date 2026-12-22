@@ -6,4 +6,4 @@
 - **ჩემი როლი გუნდში:** მარიამ ზაუტაშვილო — დეპოზიტის კალკულატორი (`depositCalculator.ts`)
 - **GitHub რეპოზიტორიის ლინკი:** https://github.com/Kuby11/bta-project-ts
 - **ჩემი ინდივიდუალური Branch:** `feature/deposit-calculator`
-- **ჩემი ბოლო Commit-ის ჰეში:** cc5186c
+- **ჩემი ბოლო Commit-ის ჰეში:** cc5186c0e4fd36555cb9baf112a5c566d1ac48a8
