@@ -6,5 +6,5 @@
 - **ჩემი როლი გუნდში:** საბა ქოჩქიანი — სესხის კალკულატორი (`loanCalculator.ts`)
 - **GitHub რეპოზიტორიის ლინკი:** https://github.com/Kuby11/bta-project-ts
 - **ჩემი ინდივიდუალური Branch:** `feature/loan-calculator`
-- **ჩემი ბოლო Commit-ის ჰეში:** `[ბოლო commit-ის ჰეში]`
+- **ჩემი ბოლო Commit-ის ჰეში:** 95e669d5f1fe693d78f303f13e155aa9a382765a
 
