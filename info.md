@@ -6,4 +6,4 @@
 - **ჩემი როლი გუნდში:** მარიამ ცუცქირიძე — ვალუტის კონვერტორი (`currencyConverter.ts`)
 - **GitHub რეპოზიტორიის ლინკი:** https://github.com/Kuby11/bta-project-ts
 - **ჩემი ინდივიდუალური Branch:** `feature/currency-converter`
-- **ჩემი ბოლო Commit-ის ჰეში:** `[ბოლო commit-ის ჰეში]`
+- **ჩემი ბოლო Commit-ის ჰეში:** 45cdfe4ee3e140ab4e0f106ac8938c7e6efd3719
